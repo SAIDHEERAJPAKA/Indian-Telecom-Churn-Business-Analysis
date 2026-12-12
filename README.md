@@ -26,7 +26,7 @@ Using Excel, I analyzed the dataset to find out *why* customers are leaving:
 
 👉 **[Documentation](https://azure2768.atlassian.net/wiki/spaces/~712020d964ab85eaf7463cad2a31cad122c8e1/pages/2490387/Agile+Execution+Jira+Board)**
 
-👉 **[screenshot of the Agile Jira Board, User Stories, and Linked Task](PASTE_YOUR_JIRA_OUTPUT_LINK_OR_SCREENSHOT_HERE)**
+👉 **[screenshot of the Agile Jira Board, User Stories, and Linked Task](https://github.com/SAIDHEERAJPAKA/Indian-Telecom-Churn-Business-Analysis/blob/main/jira_board.png)**
 
 
 
