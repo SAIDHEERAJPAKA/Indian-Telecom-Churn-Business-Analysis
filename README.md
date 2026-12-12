@@ -18,13 +18,13 @@ Using Excel, I analyzed the dataset to find out *why* customers are leaving:
 ### 📑 Business Analysis Documentation
 *All BRD, FRD, SRD, Agile, and Stakeholder documentation are hosted in one master Confluence page.*
 
-👉 **[View the Master Business Analysis Document](PASTE_YOUR_CONFLUENCE_LINK_HERE)**
+👉 **[View the Master Business Analysis Document](https://azure2768.atlassian.net/wiki/spaces/~712020d964ab85eaf7463cad2a31cad122c8e1/pages/2490370/Churn+to+Retain+Indian+Telecom+Business+Analysis)**
 
 
 
 ### 🎫 Agile Execution (Jira)
 
-👉 **[Documentation](PASTE_YOUR_JIRA_OUTPUT_LINK_OR_SCREENSHOT_HERE)**
+👉 **[Documentation](https://azure2768.atlassian.net/wiki/spaces/~712020d964ab85eaf7463cad2a31cad122c8e1/pages/2490387/Agile+Execution+Jira+Board)**
 
 👉 **[screenshot of the Agile Jira Board, User Stories, and Linked Task](PASTE_YOUR_JIRA_OUTPUT_LINK_OR_SCREENSHOT_HERE)**
 
