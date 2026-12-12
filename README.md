@@ -15,7 +15,7 @@ Using Excel, I analyzed the dataset to find out *why* customers are leaving:
 
 ### 📑 Business Analysis Documentation
 *All BRD, FRD, SRD, and Stakeholder Analysis documents in one PDF.*
-👉 **[View the Master Business Analysis Document (PDF)](https://github.com/SAIDHEERAJPAKA/Indian-Telecom-Churn-Business-Analysis/blob/main/Notes.pdf)**
+👉 **[View the Master Business Analysis Document (PDF)](https://github.com/SAIDHEERAJPAKA/Indian-Telecom-Churn-Business-Analysis/blob/main/Master_BA_Document.pdf)**
 
 ### 🎫 Agile Execution (Jira)
 
