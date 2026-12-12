@@ -20,12 +20,13 @@ Using Excel, I analyzed the dataset to find out *why* customers are leaving:
 ### 🎫 Agile Execution (Jira)
 
 👉 **[Documentation (PDF)](https://github.com/SAIDHEERAJPAKA/Indian-Telecom-Churn-Business-Analysis/blob/main/Agile%20Execution.pdf)**
+
 👉 **[screenshots of the Agile Jira Board, User Stories, and Linked Tasks](https://github.com/SAIDHEERAJPAKA/Indian-Telecom-Churn-Business-Analysis/blob/main/jira_board.png)**
 
 
 ### 💾 Raw Data
 *The original dataset used for the analysis.*
-👉 **[Download Raw Data (indian_customers_for_training.csv)](indian_customers_for_training.csv)**
+👉 **[Download Raw Data (indian_customers_for_training.csv)](https://github.com/SAIDHEERAJPAKA/Indian-Telecom-Churn-Business-Analysis/blob/main/indian_customers_for_training.csv)**
 
 
 
